@@ -1,0 +1,66 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Facilitator • Agentic Discovery Workshop</title>
+  <link rel="stylesheet" href="/styles.css" />
+</head>
+<body>
+<header>
+  <div class="brand">Facilitator Console</div>
+  <div id="wkInfo" class="small"></div>
+</header>
+<main>
+  <div class="card">
+    <h3>Workshop Builder</h3>
+    <p class="small">Facilitator API token header is set to <code>facilitator-local-token</code> by default.</p>
+    <div class="row">
+      <button id="createBtn" class="secondary">Create New Workshop</button>
+      <button id="refreshBtn" class="secondary">Refresh State</button>
+    </div>
+    <p id="invite" class="small"></p>
+  </div>
+
+  <div class="card">
+    <h3>Live Control Panel</h3>
+    <div class="grid grid-2">
+      <div>
+        <label>Phase (0-9)</label>
+        <input id="phase" type="number" min="0" max="9" value="0" />
+      </div>
+      <div>
+        <label>Mode</label>
+        <select id="mode">
+          <option>Informative</option>
+          <option>Interactive</option>
+        </select>
+      </div>
+    </div>
+    <div class="row" style="margin-top:10px">
+      <button id="applyControl">Apply Control</button>
+      <button id="lockBtn" class="secondary">Toggle Lock Inputs</button>
+      <button id="teamsBtn" class="secondary">Auto Assign Teams</button>
+      <button id="genBtn">Trigger Phase 7 Generation</button>
+    </div>
+    <p id="stateLine" class="small"></p>
+  </div>
+
+  <div class="card">
+    <h3>Roster</h3>
+    <div id="roster"></div>
+  </div>
+
+  <div class="card">
+    <h3>Live Submission Wallboard</h3>
+    <div id="ideas"></div>
+  </div>
+
+  <div class="card">
+    <h3>Generation Results</h3>
+    <div id="jobs"></div>
+  </div>
+</main>
+<script src="/facilitator.js"></script>
+</body>
+</html>
