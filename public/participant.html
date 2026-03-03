@@ -1,0 +1,63 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Participant • Agentic Discovery Workshop</title>
+  <link rel="stylesheet" href="/styles.css" />
+</head>
+<body>
+<header>
+  <div class="brand">Participant Experience</div>
+  <div id="status" class="small"></div>
+</header>
+<main>
+  <div class="card" id="joinCard">
+    <h3>Join Workshop (Phase 0)</h3>
+    <div class="grid grid-2">
+      <div><label>Workshop ID</label><input id="workshopId" /></div>
+      <div><label>Invite Token</label><input id="inviteToken" /></div>
+      <div><label>Email</label><input id="email" type="email" /></div>
+      <div><label>Job Title</label><input id="jobTitle" /></div>
+    </div>
+    <button id="joinBtn" style="margin-top:10px">Join</button>
+  </div>
+
+  <div class="card hidden" id="phaseCard">
+    <h3>Current Phase</h3>
+    <div id="phaseBanner" class="phase-banner"></div>
+    <div id="phaseContent"></div>
+  </div>
+
+  <div class="card hidden" id="ideaCard">
+    <h3>Phase 3: Brainstorm Agent Idea</h3>
+    <div class="grid grid-2">
+      <div><label>Task Name</label><input id="taskName" /></div>
+      <div><label>Process Context</label><input id="processContext" /></div>
+    </div>
+    <label style="margin-top:10px">What the agent will do</label>
+    <textarea id="agentAction"></textarea>
+    <label style="margin-top:10px">Capability Classification (comma separated)</label>
+    <input id="capabilities" placeholder="Classification, Extraction" />
+    <button id="submitIdea" style="margin-top:10px">Submit Idea</button>
+  </div>
+
+  <div class="card hidden" id="specCard">
+    <h3>Phase 6: Refine Agent Definition</h3>
+    <div><label>Idea ID</label><input id="ideaId" /></div>
+    <div class="grid grid-2" style="margin-top:8px">
+      <div><label>Role/Persona</label><input id="rolePersona" /></div>
+      <div><label>Success Criteria</label><input id="successCriteria" /></div>
+    </div>
+    <label>Instructions</label><textarea id="instructions"></textarea>
+    <label>Inputs (JSON array)</label><textarea id="inputs">[]</textarea>
+    <label>Outputs (JSON array)</label><textarea id="outputs">[]</textarea>
+    <label>Tools (JSON array)</label><textarea id="tools">[]</textarea>
+    <label>Escalations</label><textarea id="escalations"></textarea>
+    <label>Constraints</label><textarea id="constraints"></textarea>
+    <button id="saveSpec" style="margin-top:10px">Save Agent Spec</button>
+  </div>
+</main>
+<script src="/participant.js"></script>
+</body>
+</html>
